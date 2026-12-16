@@ -68,7 +68,7 @@ with tab2:
         st.subheader("Held-out test results")
         st.dataframe(res.round(4))
         st.bar_chart(res.set_index("Model")[["Accuracy", "Precision", "Recall", "F1"]])
-    for f, cap in [("figures/roc_curves.png", "ROC curves"), ("figures/cross_dataset.png", "Generalization to an unseen dataset")]:
+    for f, cap in [("roc_curves.png", "ROC curves"), ("cross_dataset.png", "Generalization to an unseen dataset")]:
         if os.path.exists(f):
             st.image(f, caption=cap)
 
