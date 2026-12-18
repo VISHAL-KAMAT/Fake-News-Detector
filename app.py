@@ -67,7 +67,6 @@ with tab2:
         res = pd.read_csv("results.csv")
         st.subheader("Held-out test results")
         st.dataframe(res.round(4))
-        st.bar_chart(res.set_index("Model")[["Accuracy", "Precision", "Recall", "F1"]])
     for f, cap in [("roc_curves.png", "ROC curves"), ("cross_dataset.png", "Generalization to an unseen dataset")]:
         if os.path.exists(f):
             st.image(f, caption=cap)
